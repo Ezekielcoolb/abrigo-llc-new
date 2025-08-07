@@ -1876,9 +1876,9 @@ useEffect(() => {
       display: "flex",
       transition: "transform 0.5s ease-in-out",
       transform: `translateX(-${
-        (100 / servicesTwo?.length) * currentIndexTwo * itemsPerViewTwo
+        (98 / servicesTwo?.length) * currentIndexTwo * itemsPerViewTwo
       }%)`,
-      width: `${(92 / itemsPerViewTwo) * servicesTwo?.length}%`,
+      width: `${(100 / itemsPerViewTwo) * servicesTwo?.length}%`,
       gap: "10px",
     }}
   >
